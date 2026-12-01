@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f1e6">
+<title>Sandali & Matheesha | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f7f1e6;--cream2:#eee4d2;--green:#243a2d;--gold:#b58b43;--gold2:#ddc58e;--muted:#777164;--serif:'Cormorant Garamond',Georgia,serif;--script:'Great Vibes',cursive;--sans:'Montserrat',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--green);font-family:var(--serif);overflow-x:hidden}
+a{color:inherit}.frame{position:fixed;inset:10px;border:1px solid #b58b4380;pointer-events:none;z-index:20}
+nav{position:absolute;top:25px;left:0;right:0;display:flex;justify-content:center;gap:22px;z-index:3;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+nav a{text-decoration:none}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:90px 22px 80px;overflow:hidden;background:radial-gradient(ellipse at center, #fffdf7 0%,var(--cream) 58%,#eee3d0 100%)}
+.hero:before,.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #b58b4350;border-radius:50%;pointer-events:none}
+.hero:before{width:440px;height:440px}.hero:after{width:480px;height:480px}
+.hero-content{position:relative;z-index:1;animation:heroIn 1.3s both}
+.kicker,.label{font:9px var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.script{font:clamp(36px,7vw,62px) var(--script);margin:14px 0 0;color:var(--green)}
+h1{font:500 clamp(53px,12vw,112px)/.86 var(--serif);letter-spacing:.055em;margin:18px 0 6px}
+.amp{font:clamp(38px,7vw,66px) var(--script);color:var(--gold);margin:5px}
+.subtitle{font:9px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:28px}
+.orn{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--gold);margin:22px auto}.orn:before,.orn:after{content:"";height:1px;width:95px;background:var(--gold2)}.orn span{font-size:17px}
+.scroll{position:absolute;bottom:26px;font:9px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);animation:bob 2s infinite}
+section{padding:90px 22px;position:relative}.inner{max-width:850px;margin:auto;text-align:center}.label{margin:0 0 14px}
+h2{font:500 clamp(40px,7vw,66px)/1 var(--serif);margin:10px 0 22px}
+.copy{font:clamp(19px,3vw,24px)/1.55 var(--serif);max-width:680px;margin:0 auto;color:#50564a}
+.names{font:500 clamp(48px,10vw,94px)/.9 var(--serif);letter-spacing:.045em;margin:28px 0 4px}
+.names2{font:500 clamp(48px,10vw,94px)/.9 var(--serif);letter-spacing:.035em;margin:4px 0 24px}
+.and{font:clamp(38px,7vw,62px) var(--script);color:var(--gold)}
+.parents{font:21px/1.4 var(--serif);margin:12px 0}
+.parents small{display:block;font:9px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.family{background:linear-gradient(180deg,var(--cream),#f1e8d8)}
+.family-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:40px auto 0;max-width:680px}
+.family-card{padding:24px 15px;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);background:#fffdf650}
+.family-card span{font:9px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.family-card p{font-size:21px;line-height:1.4;margin:10px 0 0}
+.details{background:var(--cream2)}
+.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);margin:40px auto 0;border:1px solid var(--gold2);max-width:850px}
+.detail{padding:28px 12px;border-right:1px solid var(--gold2)}.detail:last-child{border:0}
+.icon{font-size:28px;color:var(--gold);margin-bottom:12px}
+.detail b{display:block;font:9px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.detail p{font-size:22px;line-height:1.35;margin:0}
+.maplink{display:inline-block;margin-top:28px;padding:13px 22px;border:1px solid var(--gold);text-decoration:none;font:9px var(--sans);letter-spacing:.18em;text-transform:uppercase;transition:.3s}
+.maplink:hover{background:var(--green);color:var(--cream);border-color:var(--green)}
+.countdown-title{font:italic 25px var(--serif);margin-top:46px}
+.countdown{display:flex;justify-content:center;gap:10px;margin:18px auto 0}
+.time{min-width:68px;padding:12px 8px;border:1px solid var(--gold2);background:#fffdf65c}
+.time strong{display:block;font:32px var(--serif);font-weight:500}.time small{font:8px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.guest{background:var(--cream)}
+.guestline{max-width:570px;margin:45px auto 0;padding:17px 8px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);font:italic 24px var(--serif)}
+.dots{letter-spacing:.08em;color:#716d61}
+.thanks{font:clamp(28px,5vw,43px) var(--script);margin:32px 0 12px;color:var(--green)}
+.rsvp{font:10px/2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:28px}
+.rsvp a{text-decoration:none;border-bottom:1px solid var(--gold2)}
+footer{text-align:center;padding:40px 20px 70px;background:var(--cream2)}
+.footername{font:38px var(--script);color:var(--gold)}.footnote{font:8px var(--sans);letter-spacing:.25em;text-transform:uppercase;margin-top:8px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}.reveal.show{opacity:1;transform:none}
+.flower{position:absolute;color:#b58b4380;font-size:30px;animation:float 7s ease-in-out infinite;pointer-events:none}
+.f1{top:12%;left:8%}.f2{right:9%;bottom:13%;animation-delay:1.4s}.f3{top:15%;right:12%;animation-delay:2.2s}
+@keyframes heroIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(7px)}}
+@keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+@media(max-width:650px){.frame{inset:6px}nav{gap:12px;font-size:8px;letter-spacing:.12em}section{padding:72px 20px}.family-row{grid-template-columns:1fr;gap:12px}.detail-grid{grid-template-columns:1fr}.detail{border-right:0;border-bottom:1px solid var(--gold2);padding:22px 10px}.detail:last-child{border-bottom:0}.countdown{gap:6px}.time{min-width:58px}.time strong{font-size:27px}.hero:before{width:300px;height:300px}.hero:after{width:330px;height:330px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<nav><a href="#invitation">Invitation</a><a href="#details">The Details</a><a href="#rsvp">RSVP</a></nav>
+
+<header class="hero">
+  <span class="flower f1">✧</span><span class="flower f2">❧</span><span class="flower f3">✦</span>
+  <div class="hero-content">
+    <p class="kicker">Together with their families</p>
+    <p class="script">With great joy and happiness</p>
+    <div class="orn"><span>✦</span></div>
+    <h1>SANDALI</h1><div class="amp">&amp;</div><h1>MATHEESHA</h1>
+    <p class="subtitle">A celebration of love · A day to remember</p>
+  </div>
+  <div class="scroll">Scroll to discover ↓</div>
+</header>
+
+<main>
+<section id="invitation">
+ <div class="inner reveal">
+  <p class="label">The Wedding Invitation</p>
+  <h2>Two hearts, one beautiful journey</h2>
+  <p class="copy">Together with their beloved families,<br>Sandali &amp; Matheesha<br>cordially request the honour of your presence<br>at the celebration of their marriage.</p>
+  <div class="orn"><span>❧</span></div>
+  <div class="names">SANDALI</div><div class="and">and</div><div class="names2">MATHEESHA</div>
+  <p class="copy">Daughter of Mr. Upul &amp; Mrs. Priyangani<br>and<br>Son of Mr. Colambage &amp; Mrs. Ranaweera</p>
+ </div>
+</section>
+
+<section class="family">
+ <div class="inner reveal">
+  <p class="label">With the blessings of</p><h2>Our loving families</h2>
+  <div class="family-row">
+   <div class="family-card"><span>Bride's Parents</span><p>Mr. Upul<br>&amp; Mrs. Priyangani</p></div>
+   <div class="family-card"><span>Groom's Parents</span><p>Mr. Colambage<br>&amp; Mrs. Ranaweera</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="details" id="details">
+ <div class="inner reveal">
+  <p class="label">Save the Date</p><h2>Join us for the celebration</h2>
+  <div class="detail-grid">
+   <div class="detail"><div class="icon">✧</div><b>Date</b><p>Thursday<br>11th February 2027</p></div>
+   <div class="detail"><div class="icon">◷</div><b>Time</b><p>From 10:00 AM<br>Onwards</p></div>
+   <div class="detail"><div class="icon">⌖</div><b>Venue</b><p>Sawingir Hills<br>Azelia Hall<br>Gonapola</p></div>
+  </div>
+  <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Sawingir+Hills+Azelia+Hall+Gonapola" target="_blank" rel="noopener">View venue on Google Maps ↗</a>
+  <div class="countdown-title">Counting down to our special day</div>
+  <div class="countdown" aria-live="polite">
+   <div class="time"><strong id="days">--</strong><small>Days</small></div>
+   <div class="time"><strong id="hours">--</strong><small>Hours</small></div>
+   <div class="time"><strong id="minutes">--</strong><small>Minutes</small></div>
+   <div class="time"><strong id="seconds">--</strong><small>Seconds</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="rsvp" class="guest">
+ <div class="inner reveal">
+  <p class="label">Your presence is our present</p><h2>We would be honoured</h2>
+  <p class="copy">Your presence will make our celebration even more meaningful.<br>We look forward to sharing this beautiful day with you.</p>
+  <div class="guestline">Mr. / Mrs. <span class="dots">........................................</span></div>
+  <div class="thanks">We can't wait to celebrate with you!</div>
+  <div class="rsvp">Kindly RSVP · Regrets only<br>
+   Sandali · <a href="https://wa.me/94774367063">0774367063</a><br>
+   Matheesha · <a href="https://wa.me/94771981820">0771981820</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="footername">Sandali &amp; Matheesha</div><div class="footnote">With love · 11 February 2027</div></footer>
+
+<script>
+const weddingDate = new Date("2027-02-11T10:00:00+05:30").getTime();
+function tick(){
+ const d=Math.max(0,weddingDate-Date.now());
+ const vals={days:Math.floor(d/86400000),hours:Math.floor(d%86400000/3600000),minutes:Math.floor(d%3600000/60000),seconds:Math.floor(d%60000/1000)};
+ Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body></html>
